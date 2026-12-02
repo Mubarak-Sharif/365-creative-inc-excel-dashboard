@@ -1,4 +1,4 @@
-# 📊 365 Creative Inc. — Sales Performance Dashboard (Excel)
+# 📊 365 Creative Inc.  Sales Performance Dashboard (Excel)
 
 An interactive **Excel dashboard** built for 365 Creative Inc., an Australian retail company with two chains, **Fashions Direct** and **Next Look**, to track sales and profit across chains, categories, states, and managers.
 
