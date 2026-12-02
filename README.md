@@ -66,4 +66,4 @@ The management of 365 Creative Inc. needed one interactive view to monitor chain
 
 **Mubarak Sharif**  
 Data Analyst | Power BI • SQL • Excel • Python  
-🔗 [LinkedIn](#) • 💻 [GitHub](https://github.com/Mubarak-Sharif)
+🔗 [LinkedIn](https://www.linkedin.com/in/mubarak-sharif) • 💻 [GitHub](https://github.com/Mubarak-Sharif)
